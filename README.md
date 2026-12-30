@@ -46,7 +46,7 @@ Worked on MF-HCT, a hybrid CNN-Transformer model for music genre classification.
 
 | Area | Technologies |
 |---|---|
-| **Languages** | C • C++ • Python • JavaScript • TypeScript • SQL |
+| **Languages** | C • C++ • Python • JavaScript • TypeScript • SQL • R |
 | **Frontend** | HTML5 • CSS • React • Vite • Tailwind CSS |
 | **Backend & Database** | REST APIs • Supabase • SQLite • FastAPI *(Learning)* • SQLAlchemy *(Learning)* |
 | **AI & ML** | NumPy • Pandas • Scikit-learn *(Learning)* |
@@ -54,12 +54,29 @@ Worked on MF-HCT, a hybrid CNN-Transformer model for music genre classification.
 
 ## 📜 Certifications
 
-- **IBM** – Data Science, C/C++ Programming
-- **Deloitte Australia** (Job Simulations) – Data Analytics, Technology, Cyber
-- **JP Morgan** – AI Course, Software Engineering Job Simulation
-- **Cisco** – CCNA
-- **Red Hat Academy**
-- **Software Foundation** – C Programming
+**Python, Data Science & ML**
+- **IBM** – Data Science, Python for Data Science, Data Science 101 (SkillsBuild)
+- **Cisco** – Python Essentials 1
+- **Ganpat University** – Python 101 for Data Science, Data Visualization with Python, Machine Learning with R, Machine Learning: Dimensionality Reduction, R for Data Science
+
+**Databases, Big Data & Cloud**
+- **Ganpat University** – SQL and Relational Databases 101, NoSQL and DBaaS 101, Big Data 101, IBM Cloud Essentials
+
+**C & C++ Programming**
+- **IBM** – C/C++ Programming
+- **Ganpat University** – Advanced Programming with C, Software Foundation Course with C Programming
+
+**Networking & Linux**
+- **Cisco** – CCNA: Introduction to Networks
+- **Red Hat** – System Administration I (RH124), v9.3 and v8.2
+
+**AI**
+- **J.P. Morgan** – AI Course
+- **UniAthena** – AI Central (ChatGPT and Generative AI)
+
+**Job Simulations (Forage)**
+- **J.P. Morgan** – Software Engineering
+- **Deloitte Australia** – Data Analytics, Technology, Cyber
 
 ## 📚 Currently Learning
 
